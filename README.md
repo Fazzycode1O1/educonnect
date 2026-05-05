@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EduConnect
 
 A full-stack social academic learning community platform built with the MERN stack.
@@ -92,3 +93,7 @@ npm run dev
 | POST   | /api/auth/logout  | Logout user         |
 | GET    | /api/users/profile | Get own profile   |
 | GET    | /api/courses      | List courses        |
+=======
+# educonnect
+Made By Software Engineer students
+>>>>>>> c067064499aca7367d0af691614d1f240975f971
