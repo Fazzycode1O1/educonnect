@@ -1,6 +1,10 @@
 import { io } from 'socket.io-client';
 
-const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
+const SOCKET_URL =
+  import.meta.env.VITE_SOCKET_URL?.trim() ||
+  (import.meta.env.PROD
+    ? 'https://educonnect-backend-mb8p.onrender.com'
+    : 'http://localhost:5000');
 
 let socket = null;
 

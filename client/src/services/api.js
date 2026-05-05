@@ -1,7 +1,17 @@
 import axios from 'axios';
 
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL?.trim() ||
+  (import.meta.env.PROD
+    ? 'https://educonnect-backend-mb8p.onrender.com/api'
+    : '/api');
+
+if (import.meta.env.DEV) {
+  console.log('API_BASE_URL:', API_BASE_URL);
+}
+
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api',
+  baseURL: API_BASE_URL,
   withCredentials: true,
 });
 
